@@ -1,4 +1,4 @@
-Hello!  This is just a VS project posted on the github. I was lazy, and did a lot of things really quickly. Feel free to refactor the code that is essentially just a ui wrapper and for saving the data you send and recieve.
+Hello!  This is just a VS project posted on the github. I was lazy, and did a lot of things really quickly. Feel free to refactor the code that is essentially just a really simple console wrapper for saving the data you send and recieve from Horde's rest API.
 TL;DR, this entire project is intended to get forked and improved. Just go and be creative, this is the lightest weight stuff I could come up with in ~two days that fit my requirements. I can do better, for sure, I'm just gonna take a breather before I work further.
 I also don't care about licensing. This is entirely just cause I needed something like this for a future project of mine, an MCP with a clean UI, kind of like silly tavern but what if it wasn't just a tavern, and I decided to do this part of the project for fun to see how far I'd get on it now. 
   
