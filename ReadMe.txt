@@ -65,3 +65,5 @@ Maybe I do this real quick. I was gonna make my own UI engine from scratch for f
 I'm also going to add a streaming read functionality, so user can quickly just have it dump outputs to console then allow you to type out a new response and send it at will for easier testing.
 
 Also on the list is better error logging and handling. 
+
+Yeah anyone who can use this will figure it out from here. I'm having issues fighting with GitHub. I give up. Have fun!
